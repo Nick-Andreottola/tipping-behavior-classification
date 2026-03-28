@@ -20,8 +20,8 @@ Machine learning project to determine if a customer would leave a "good tip"(>15
 ## Results
 - Logistic Regression: ~90% accuracy
 - Decision Tree Classifier: ~86% accuracy
-- Random Forest Classifier: 75% accuracy
-- Baseline(dummy) model: 55% accuracy
+- Random Forest Classifier: ~75% accuracy
+- Baseline(dummy) model: ~55% accuracy
 
 ## Tools & Libraries
 - Python  
